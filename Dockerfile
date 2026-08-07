@@ -1,5 +1,4 @@
-ARG UBUNTU_RELEASE=22.04
-FROM ubuntu:${UBUNTU_RELEASE} as base
+FROM ubuntu:26.04 AS base
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
